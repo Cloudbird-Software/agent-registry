@@ -541,7 +541,7 @@ entries:
     lifecycle: active
     decision_status: accepted
     archive_path: adr/ADR-0075-amend-canary-c4-c5-dual-track-and-sha-pin.md
-    content_sha256: c99f7941bd628a8dcfa6b51321899df0a3a3f5f54cc57a5a5aebdfc4db0677b0
+    content_sha256: aaeba77d9cd4f69e1f35dafbe8f2a59eba0e9a7e5c71c36d0a9cb34f2f7fbb8d
   - number: 79
     title: "ADR-0067 修订——spec 阶段攻击面 S1'–S5' + 每 PR 频率"
     file: ADR-0079-amend-0067-spec-stage-attack-surface.md
