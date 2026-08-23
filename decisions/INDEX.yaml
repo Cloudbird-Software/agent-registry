@@ -549,6 +549,13 @@ entries:
     decision_status: accepted
     archive_path: adr/ADR-0079-amend-0067-spec-stage-attack-surface.md
     content_sha256: d2333a7617a08259c35663f6f6b68befefc98356855e6d8d20aba6aa08332d20
+  - number: 80
+    title: "ADR-0056 DECISION-02 修订——验证者 APP 挂载 holdout + 仅测试/验证路径写权"
+    file: ADR-0080-amend-0056-verifier-app-holdout.md
+    lifecycle: active
+    decision_status: accepted
+    archive_path: adr/ADR-0080-amend-0056-verifier-app-holdout.md
+    content_sha256: aac734d683e4da977a171ca3e28e1b29c58e98defbd2f74fdc8a3e5f2944cb92
   - number: 76
     title: "AG-1 修订——开发身份唯一与验证者身份独立"
     file: ADR-0076-agent-identity-verifier-app.md
