@@ -556,6 +556,13 @@ entries:
     decision_status: accepted
     archive_path: adr/ADR-0080-amend-0056-verifier-app-holdout.md
     content_sha256: aac734d683e4da977a171ca3e28e1b29c58e98defbd2f74fdc8a3e5f2944cb92
+  - number: 81
+    title: "ADR-0061 修订——验证者 APP 合法写豁免通道"
+    file: ADR-0081-amend-0061-verifier-write-exemption.md
+    lifecycle: active
+    decision_status: accepted
+    archive_path: adr/ADR-0081-amend-0061-verifier-write-exemption.md
+    content_sha256: 8fa9339c1ba3bf8f9fcf2934799d6905ba15ff00cf16dddee503267f5a0bbcd1
   - number: 76
     title: "AG-1 修订——开发身份唯一与验证者身份独立"
     file: ADR-0076-agent-identity-verifier-app.md
