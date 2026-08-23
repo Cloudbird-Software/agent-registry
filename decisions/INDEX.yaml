@@ -542,13 +542,6 @@ entries:
     decision_status: accepted
     archive_path: adr/ADR-0075-amend-canary-c4-c5-dual-track-and-sha-pin.md
     content_sha256: c99f7941bd628a8dcfa6b51321899df0a3a3f5f54cc57a5a5aebdfc4db0677b0
-  - number: 79
-    title: "ADR-0067 修订——spec 阶段攻击面 S1'–S5' + 每 PR 频率"
-    file: ADR-0079-amend-0067-spec-stage-attack-surface.md
-    lifecycle: active
-    decision_status: accepted
-    archive_path: adr/ADR-0079-amend-0067-spec-stage-attack-surface.md
-    content_sha256: d2333a7617a08259c35663f6f6b68befefc98356855e6d8d20aba6aa08332d20
   - number: 76
     title: "AG-1 修订——开发身份唯一与验证者身份独立"
     file: ADR-0076-agent-identity-verifier-app.md
@@ -556,3 +549,10 @@ entries:
     decision_status: accepted
     archive_path: adr/ADR-0076-agent-identity-verifier-app.md
     content_sha256: 6e602668588d6aeef4e651e5d4a3c2bd6b4bd840da294488cf68d35d333d9889
+  - number: 79
+    title: "ADR-0067 修订——spec 阶段攻击面 S1'–S5' + 每 PR 频率"
+    file: ADR-0079-amend-0067-spec-stage-attack-surface.md
+    lifecycle: active
+    decision_status: accepted
+    archive_path: adr/ADR-0079-amend-0067-spec-stage-attack-surface.md
+    content_sha256: d2333a7617a08259c35663f6f6b68befefc98356855e6d8d20aba6aa08332d20
