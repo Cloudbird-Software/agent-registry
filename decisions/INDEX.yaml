@@ -571,9 +571,9 @@ entries:
     archive_path: adr/ADR-0076-agent-identity-verifier-app.md
     content_sha256: 6e602668588d6aeef4e651e5d4a3c2bd6b4bd840da294488cf68d35d333d9889
   - number: 82
-    title: "红队守门制度收口——默认 verifier 范式、CNB 通道与 fallback、五轮 dogfood"
+    title: "红队守门制度收口——默认 verifier 范式、CNB 通道与 fallback、五轮 dogfood 经验"
     file: ADR-0082-redteam-gate.md
     lifecycle: active
     decision_status: accepted
     archive_path: adr/ADR-0082-redteam-gate.md
-    content_sha256: 5aa1964bfff37616b5692ddb2e89586e74ea6a913ac81fbbdce5bb5b0c1f84da
+    content_sha256: 65137567cdbe8b437764333830823dd71c94d63541d3ffea652d7f091c10c793
