@@ -584,3 +584,10 @@ entries:
     decision_status: accepted
     archive_path: adr/ADR-0083-t14-suite-gate.md
     content_sha256: 8f987ff2388a56126607690a37c079533582853665502ed5f5305f73977024b5
+  - number: 84
+    title: "QW_Arena1 建仓申报与语言规范豁免——千问 AI Arena「一键出海」参赛仓（Python）"
+    file: ADR-0084-qw-arena1-competition-python-exemption.md
+    lifecycle: active
+    decision_status: accepted
+    archive_path: adr/ADR-0084-qw-arena1-competition-python-exemption.md
+    content_sha256: 8d31d1f29c9d7bd6e5388aa43206be4148f0631b1cf772ab40b1d8457d3a842b
